@@ -157,7 +157,19 @@ Matches a resume against a job description: **hybrid scoring** (LLM 70% + determ
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+### 📊 [E-Commerce Analytics Dashboard](https://github.com/hanzalasqb/ecommerce-analytics-dashboard)
+Interactive analysis of **98,000 real orders** from the Brazilian marketplace Olist: Pandas cleaning and merging, 13 chart types and linked filters that update every chart and KPI together. Key finding: late orders average 2.27 stars, on-time orders 4.29.
+
+<a href="https://hanzalasqb-ecommerce-analytics.streamlit.app"><img src="https://raw.githubusercontent.com/hanzalasqb/hanzalasqb.github.io/main/public/projects/ecommerce-analytics.webp" alt="E-Commerce Analytics Dashboard" /></a>
+
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Streamlit`
+
+**[▶ Live demo](https://hanzalasqb-ecommerce-analytics.streamlit.app)** · **[Code](https://github.com/hanzalasqb/ecommerce-analytics-dashboard)**
+
+</td>
+<td width="50%" valign="top">
 
 ### ✨ [3D Developer Portfolio](https://github.com/hanzalasqb/hanzalasqb.github.io)
 My portfolio site: a real-time **Three.js** hero scene, 3D tilt cards, scroll-driven motion and every project with its demo and source. Lazy-loads the 3D scene and respects reduced-motion settings.
@@ -174,7 +186,7 @@ My portfolio site: a real-time **Three.js** hero scene, 3D tilt cards, scroll-dr
 
 ## 🗂️ All projects
 
-> 21 public projects grouped by area. ▶ = live demo in the browser.
+> 22 public projects grouped by area. ▶ = live demo in the browser.
 
 ### 🤖 AI & LLM
 
@@ -200,6 +212,12 @@ My portfolio site: a real-time **Three.js** hero scene, 3D tilt cards, scroll-dr
 | 🔥 **[Ember & Saffron](https://github.com/hanzalasqb/ember-saffron-restaurant)** | AI restaurant platform: allergen-aware ordering with live tracking, table reservations, real-time kitchen display and an AI concierge | React · Node.js · PostgreSQL · SSE | [▶ Demo](https://hanzalasqb.github.io/ember-saffron-restaurant/) · [Code](https://github.com/hanzalasqb/ember-saffron-restaurant) |
 | 💎 **[By Salma](https://github.com/hanzalasqb/by-salma)** | Jewellery store: cinematic storefront, cart, COD checkout, coupons, shipping rules and role-based admin panel | React · tRPC · Drizzle · MySQL · S3 | [Code](https://github.com/hanzalasqb/by-salma) |
 | 🧪 **[Zyvenox Lab](https://github.com/hanzalasqb/zyvenoxNew)** | Studio platform: 3D marketing site, AI service navigator, cost estimator, secure client portal and admin back-office on AWS EC2 + RDS | React · tRPC · Drizzle · MySQL · AWS · Nginx | [Code](https://github.com/hanzalasqb/zyvenoxNew) |
+
+### 📊 Data & analytics
+
+| Project | What it does | Stack | Links |
+|---------|--------------|-------|-------|
+| 📊 **[E-Commerce Analytics Dashboard](https://github.com/hanzalasqb/ecommerce-analytics-dashboard)** | Sales and customer-behaviour dashboard on 98,000 real Olist orders: data cleaning, 13 chart types, linked filters, KPI cards and an EDA notebook | Python · Pandas · Matplotlib · Seaborn · Streamlit | [▶ Demo](https://hanzalasqb-ecommerce-analytics.streamlit.app) · [Code](https://github.com/hanzalasqb/ecommerce-analytics-dashboard) |
 
 ### 📡 IoT & embedded
 
